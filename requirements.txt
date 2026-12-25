@@ -1,0 +1,5 @@
+# Zero external Python packages required!
+# Uses 100% Python 3.13 stdlib (urllib, json, hashlib, subprocess, argparse, tempfile).
+# System dependencies (installed via Homebrew):
+#   - ffmpeg
+#   - whisper-cpp  (with ggml-base.en.bin model)

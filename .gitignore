@@ -1,0 +1,15 @@
+.env
+.state/
+output/
+samples/private/
+*.mp3
+*.mp4
+*.wav
+*.m4a
+*.mov
+*.webm
+*.ogg
+*.flac
+__pycache__/
+*.pyc
+.DS_Store
